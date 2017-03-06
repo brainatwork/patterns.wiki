@@ -8,7 +8,7 @@ The builder pattern is an object creation software design pattern. Unlike the ab
 
 The builder pattern has another benefit. It can be used for objects that contain flat data (html code, SQL query, X.509 certificate...), that is to say, data that can't be easily edited. This type of data can't be edited step by step and must be edited at once.
 
-**Definition:** The intent of the Builder design pattern is to separate the construction of a complex object from its representation. By doing so the same construction process can create different representations.
+**Definition:** _The intent of the Builder design pattern is to separate the construction of a complex object from its representation. By doing so the same construction process can create different representations._
 
 **Advantages:**
 * Allows you to vary a product’s internal representation.
