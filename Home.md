@@ -15,5 +15,7 @@ The builder pattern has another benefit. It can be used for objects that contain
 * Encapsulates code for construction and representation.
 * Provides control over steps of construction process.
 
-**Disavantages:**
+**Disadvantages:**
 * Requires creating a separate ConcreteBuilder for each different type of Product.
+
+[Wikipedia](https://en.wikipedia.org/wiki/Builder_pattern/)
