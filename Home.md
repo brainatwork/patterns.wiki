@@ -26,3 +26,5 @@ References: [Wikipedia](https://en.wikipedia.org/wiki/Builder_pattern/)
 Factory pattern is one of the most used design patterns in Java. This type of design pattern comes under creational pattern as this pattern provides one of the best ways to create an object.
 
 Factory, as name suggest, is a place to create some different products which are somehow similar in features yet divided in categories. **We create object without exposing the creation logic to the client and refer to newly created object using a common interface**.
+
+References: [Tutorials Point](https://www.tutorialspoint.com/design_pattern/factory_pattern.htm)
