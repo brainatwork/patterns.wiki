@@ -10,6 +10,6 @@ MVP is a user interface architectural pattern engineered to facilitate automated
 * The presenter acts upon the model and the view. It retrieves data from repositories (the model), and formats it for display in the view.
 * The view is a passive interface that displays data (the model) and routes user commands (events) to the presenter to act upon that data.
 
-![](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter#/media/File:Model_View_Presenter_GUI_Design_Pattern.png)
+![](https://en.wikipedia.org/wiki/Model-view-presenter#/media/File:Model_View_Presenter_GUI_Design_Pattern.png)
 
 References: [Wikipedia](https://en.wikipedia.org/wiki/Model-view-presenter)
